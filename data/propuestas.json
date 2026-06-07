@@ -1,16 +1,93 @@
 [
-    {
-      "id": 1,
-      "titulo": "Canal de información verificada",
-      "mensaje": "Crear un canal comunitario para publicar avisos con fuente, fecha y responsable.",
-      "categoria": "prevencion-desinformacion",
-      "audiencia": "comunidad general",
-      "tono": "informativo",
-      "llamadoAccion": "Consultar únicamente los avisos publicados por canales verificados.",
-      "autor": "Equipo comunitario",
-      "estado": "recibida",
-      "revisionEditorial": "pendiente",
-      "fecha": "2026-04-26T00:00:00.000Z"
-    }
-  ]
-  
+  {
+    "id": 1,
+    "titulo": "Canal de información verificada",
+    "mensaje": "Crear un canal comunitario para publicar avisos con fuente, fecha y responsable.",
+    "categoria": "prevencion-desinformacion",
+    "audiencia": "comunidad general",
+    "tono": "informativo",
+    "llamadoAccion": "Consultar únicamente los avisos publicados por canales verificados.",
+    "autor": "Equipo comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-04-26T00:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.",
+    "categoria": "participacion-ciudadana",
+    "audiencia": "comunidad general",
+    "tono": "pedagogico",
+    "llamadoAccion": "Consulta la información oficial antes de compartir mensajes en grupos comunitarios.",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-06-06T23:11:31.273Z"
+  },
+  {
+    "id": 3,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.fef",
+    "categoria": "participacion-ciudadana",
+    "audiencia": "comunidad general",
+    "tono": "pedagogico",
+    "llamadoAccion": "Consulta la información oficial antes de compartir mensajes en grupos comunitarios.wda",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-06-06T23:11:41.538Z"
+  },
+  {
+    "id": 4,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.fef",
+    "categoria": "participacion-ciudadana",
+    "audiencia": "comunidad general",
+    "tono": "pedagogico",
+    "llamadoAccion": "Consulta la información oficial antes de compartir mensajes en grupos comunitarios.wda",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-06-06T23:11:43.062Z"
+  },
+  {
+    "id": 5,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.fef",
+    "categoria": "participacion-ciudadana",
+    "audiencia": "comunidad general",
+    "tono": "pedagogico",
+    "llamadoAccion": "Consulta la información oficial antes de compartir mensajes en grupos comunitarios.wda",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-06-06T23:11:43.290Z"
+  },
+  {
+    "id": 6,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "2003. Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.",
+    "categoria": "prevencion-desinformacion",
+    "audiencia": "comunidad general",
+    "tono": "informativo",
+    "llamadoAccion": "003.Consulta la información oficial antes de compartir mensajes en grupos comunitarios.",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-06-07T00:10:05.799Z"
+  },
+  {
+    "id": 7,
+    "titulo": "Avisos claros para la comunidad",
+    "mensaje": "2003. Publicar avisos semanales con fuente, fecha y lenguaje claro para prevenir rumores.",
+    "categoria": "prevencion-desinformacion",
+    "audiencia": "comunidad general",
+    "tono": "informativo",
+    "llamadoAccion": "003.Consulta la información oficial antes de compartir mensajes en grupos comunitarios.",
+    "autor": "Grupo juvenil comunitario",
+    "estado": "recibida",
+    "revisionEditorial": "pendiente",
+    "fecha": "2026-06-07T00:10:07.575Z"
+  }
+]
